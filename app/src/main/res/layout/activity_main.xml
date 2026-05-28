@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F0F1A"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Updated Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Malayalam Voice to Text"
+            android:textSize="26sp"
+            android:textColor="#E0AAFF"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="48dp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Offline  ·  On-Device  ·  Malayalam"
+            android:textSize="12sp"
+            android:textColor="#7B7B9A"
+            android:gravity="center"
+            android:layout_marginBottom="40dp"/>
+
+        <!-- Record Button only — no Load button -->
+        <Button
+            android:id="@+id/btnRecord"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:text="🎙  Record"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#7B2FBE"
+            android:enabled="false"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Status -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⏳ Loading model…"
+            android:textSize="14sp"
+            android:textColor="#9B9BB0"
+            android:gravity="center"
+            android:minHeight="48dp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Transcript label -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TRANSCRIPT"
+            android:textSize="11sp"
+            android:textColor="#7B2FBE"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Transcript output -->
+        <TextView
+            android:id="@+id/tvTranscript"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="200dp"
+            android:hint="Your Malayalam speech will appear here…"
+            android:textColorHint="#2A2A45"
+            android:textSize="22sp"
+            android:textColor="#E0AAFF"
+            android:lineSpacingMultiplier="1.6"
+            android:background="#1A1A2E"
+            android:padding="16dp"
+            android:layout_marginBottom="36dp"/>
+
+    </LinearLayout>
+</ScrollView>
